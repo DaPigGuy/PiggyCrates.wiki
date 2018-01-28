@@ -16,6 +16,7 @@ crates:
     #block: "173:0" (id:meta; the block under chest to determine crate type)
 ```
 You are not limited to only two enchantments, this plugin allows for unlimited enchants as long as the enchantments are registered into pmmp. In other words, if you are using other enchantment plugins other than PiggyCustomEnchants or PMMP, those enchantments will also work.
+
 -----
 ### Example Configuration with/without Custom Enchants:
 With custom enchants, simply refer to the second drop item. <br>
