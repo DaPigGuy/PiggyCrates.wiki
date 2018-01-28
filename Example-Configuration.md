@@ -6,7 +6,7 @@ crates:
       #1: (id of drop)
         #name: "Example Item" (name of item)
         #meta: 0 (meta/dmg value of item)
-        #amount: 10 (amount of items given for this drop)
+        #amount: 10 (amount of items that are received from this drop)
         #enchantments:
           #enchantment1:
             #level: 1
