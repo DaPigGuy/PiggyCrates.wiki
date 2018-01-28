@@ -19,6 +19,7 @@ crates:
 With custom enchants, simply refer to the second drop item. <br>
 Without custom enchants, simply refer to the first drop item.
 ```
+crates:
   example:
     drops:
       3:
