@@ -1,4 +1,4 @@
-### Default Configuration:
+### Configuration Guide:
 ```
 crates:
   #example: (crate type - name of the crate)
